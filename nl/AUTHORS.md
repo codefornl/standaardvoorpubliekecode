@@ -42,6 +42,7 @@ translation-title: Nederlandse vertaling van de Standaard voor Publieke Code
 * Vertaalbureau Scriptware
 * Eva van Sloten, Opensourcewerken
 * Jacco Brouwer
+* Elena Findley-de Regt, ICATT-INFO
 * Johan Groenen, Code for NL
 * Maurice Hendriks, Ministerie van Volksgezondheid, Welzijn en Sport
 * Tom Ootes, Developer Overheid
