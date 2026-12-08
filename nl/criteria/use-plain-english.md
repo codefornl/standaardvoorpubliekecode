@@ -58,7 +58,7 @@ Vertalingen vergroten verder het mogelijke bereik van een [codebase](../glossary
 
 - Zorg ervoor dat er voldoende personeel of budget is om vertalingen te verzorgen voor de hoofdtalen.
 
-- Probeer het gebruik van acroniemen, afkortingen, woordspelingen of juridische , taaltermen, of domeinspecifieke termen bij interne communicatie in en tussen teams en belanghebbenden te beperken. Voeg dergelijke termen toe aan een woordenlijst en verwijs ernaar vanaf de plekken waar ze worden gebruikt.
+- Probeer het gebruik van acroniemen, afkortingen, woordspelingen of juridische, taalspecifieke of domeinspecifieke termen bij interne communicatie in en tussen teams en belanghebbenden te beperken. Voeg dergelijke termen toe aan een woordenlijst en verwijs ernaar vanaf de plekken waar ze worden gebruikt.
 
 - Wees kritisch op documentatie en beschrijvingen in voorstellen en wijzigingen. Als je iets niet begrijpt, zullen anderen er waarschijnlijk ook moeite mee hebben.
 
