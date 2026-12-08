@@ -23,6 +23,7 @@ Elke actieve bijdrager in de community kan verzoeken om lid te worden van de red
 
 De huidige redactieleden zijn:
 
+- Elena Findley-de Regt (ICATT-INFO)
 - Johan Groenen (Code for NL)
 - Eva van Sloten
 - Tom Ootes (Developer Overheid)
